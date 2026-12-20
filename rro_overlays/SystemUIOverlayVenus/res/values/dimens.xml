@@ -17,4 +17,8 @@
     <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. If unspecified, UI that
          relies on this value will not be sized correctly. -->
     <item name="pixel_pitch" format="float" type="dimen">49.29</item>
+
+    <!-- Maximum status bar burn-in protection offsets -->
+    <dimen name="status_bar_burn_in_max_offset_x">8px</dimen>
+    <dimen name="status_bar_burn_in_max_offset_y">4px</dimen>
 </resources>
