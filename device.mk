@@ -14,6 +14,10 @@ $(call inherit-product-if-exists, device/xiaomi/miuicamera-venus/device.mk)
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
 $(call soong_config_set,camera,package_name,com.android.camera)
 
+# Bluetooth
+$(call soong_config_set,bluetooth,a2dp_sbc_encoder_sample_rates,44100$(comma)48000)
+$(call soong_config_set,bluetooth,a2dp_sbc_encoder_channel_modes,MONO$(comma)JOINT_STEREO$(comma)DUAL)
+
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureOverlayVenus
