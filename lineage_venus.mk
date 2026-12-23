@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Wi-Fi Display, we ship our own WfdCommon
+TARGET_PROVIDES_WFD := true
+
 # Inherit from venus device
 $(call inherit-product, device/xiaomi/venus/device.mk)
 
