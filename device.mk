@@ -18,6 +18,9 @@ $(call soong_config_set,camera,package_name,com.android.camera)
 $(call soong_config_set,bluetooth,a2dp_sbc_encoder_sample_rates,44100$(comma)48000)
 $(call soong_config_set,bluetooth,a2dp_sbc_encoder_channel_modes,MONO$(comma)JOINT_STEREO$(comma)DUAL)
 
+# LiveDisplay
+$(call soong_config_set_bool,livedisplay_sysfs,enable_af,true)
+
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureOverlayVenus
